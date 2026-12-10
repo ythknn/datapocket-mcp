@@ -3,12 +3,12 @@
   "name": "io.github.ythknn/datapocket",
   "title": "DataPocket",
   "description": "Read-only web analytics and revenue attribution: traffic, sources, goals, funnels and revenue.",
-  "websiteUrl": "https://datapocket.vo1d.studio/reference/mcp",
-  "version": "1.0.0",
+  "websiteUrl": "https://trydatapocket.xyz/reference/mcp",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://datapocket.vo1d.studio/api/mcp"
+      "url": "https://trydatapocket.xyz/api/mcp"
     }
   ]
 }

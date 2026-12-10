@@ -9,11 +9,11 @@ DataPocket is free hosted web analytics with revenue attribution. Its remote MCP
 
 ## Connect
 
-- Endpoint: `https://datapocket.vo1d.studio/api/mcp` (Streamable HTTP).
+- Endpoint: `https://trydatapocket.xyz/api/mcp` (Streamable HTTP).
 - claude.ai or Claude Desktop: Settings, Connectors, Add custom connector, enter the URL, then sign in to DataPocket and tick the websites to share (OAuth, no key).
 - Claude Code with a read-only key:
-  `claude mcp add --transport http datapocket https://datapocket.vo1d.studio/api/mcp --header "Authorization: Bearer dpk_..."`
-- Docs: https://datapocket.vo1d.studio/reference/mcp
+  `claude mcp add --transport http datapocket https://trydatapocket.xyz/api/mcp --header "Authorization: Bearer dpk_..."`
+- Docs: https://trydatapocket.xyz/reference/mcp
 
 ## How to answer
 

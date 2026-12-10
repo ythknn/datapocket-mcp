@@ -2,7 +2,7 @@
   "mcpServers": {
     "datapocket": {
       "type": "http",
-      "url": "https://datapocket.vo1d.studio/api/mcp"
+      "url": "https://trydatapocket.xyz/api/mcp"
     }
   }
 }

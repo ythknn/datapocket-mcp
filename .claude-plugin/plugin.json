@@ -1,11 +1,11 @@
 {
   "name": "datapocket",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-only web analytics and revenue attribution from DataPocket in Claude Code: traffic, sources, goals, funnels, revenue, AI crawlers.",
   "author": {
     "name": "DataPocket"
   },
-  "homepage": "https://datapocket.vo1d.studio/reference/mcp",
+  "homepage": "https://trydatapocket.xyz/reference/mcp",
   "keywords": [
     "analytics",
     "web-analytics",
